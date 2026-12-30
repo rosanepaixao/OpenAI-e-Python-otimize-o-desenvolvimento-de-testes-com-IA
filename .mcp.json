@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "seleniumboot": {
+            "command": "C:\\Python312\\Scripts\\seleniumboot-mcp.exe",
+            "args": []
+        }
+    }
+}
